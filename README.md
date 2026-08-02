@@ -1,5 +1,7 @@
 # Maven Demo Project
 
+![Build Status](https://github.com/khushi-awasthi/maven-multi-module-demo/actions/workflows/maven.yml/badge.svg)
+
 A small **multi-module Maven project** built as a portfolio piece to demonstrate practical Maven skills:
 parent POM, dependency management, inter-module dependencies, plugins, profiles, and a CI pipeline.
 
