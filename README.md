@@ -53,11 +53,3 @@ Expected output from running the jar:
 10 / 4 = 2.5
 ```
 
-## Why this is a good interview talking point
-
-This project is small on purpose — the goal isn't complexity, it's being able to explain **every line**
-of the POM files confidently: why `dependencyManagement` exists, what `scope=test` does, why the shade
-plugin is needed to produce a runnable jar, and how Maven resolves the `core` → `api` dependency graph.
-
-Push this to GitHub and the Actions badge will show a live green build, which is a strong, visible signal
-in a resume/portfolio link.
